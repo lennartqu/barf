@@ -1,0 +1,54 @@
+- Name: "Muskelfleisch (Rind)"
+  Fett: 17.5
+  Protein: 20.0
+  Feuchte: 74.0
+  Ca: 0.01
+  P: 0.2
+  Energie: 180
+
+- Name: "Pansen"
+  Fett: 5.0
+  Protein: 20.0
+  Feuchte: 71.0
+  Ca: 0.02
+  P: 0.1
+  Energie: 110
+
+- Name: "Hühnerhälse ganz"
+  Fett: 8.0
+  Protein: 15.0
+  Feuchte: 73.0
+  Asche: 4.0
+  Ca: 1
+  P: 0.6
+  CaP_Verhältnis: 1.67
+- Name: "Hühnerhälse grob gewolft"
+  Fett: 28.0
+  Protein: 13.0
+  Feuchte: 56.0
+  Rohfaser: 4.0
+  Ca: 0.9
+  P: 0.6
+  CaP_Verhältnis: 1.5
+  Energie: 222.9
+- Name: "Kalbsbrustknochen"
+  Protein: 17.0
+  Fett: 24.0
+  Feuchte: 45.0
+  Ca: 13.8
+- Name: "Ganzes Huhn, gewolft"
+  Protein: 17.2
+  Fett: 18.8
+  Ca: 1.0
+  P: 0.6
+  CaP_Verhältnis: 1.67
+  Zusammensetzung: "100 % Huhn, gewolft (mit Innereien und Karkasse, ohne Gefieder, Füße und Kopf), ca. 15–20 % Knochenanteil"
+- Name: "Muskelfleisch durchwachsen, gewolft"
+  Protein: 20.0
+  Fett: 17.5  # Mittelwert aus 15–20 %
+  Feuchte: 74.0
+  Zusammensetzung: "100 % Rind, gewolft (Muskelfleisch wie gewachsen, Knorpel und Fett)"
+- Name: "Lefzen (Rind)"
+  Protein: 66.1
+  Fett: 10.3
+  Feuchte: 23.6

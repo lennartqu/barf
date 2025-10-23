@@ -1,0 +1,12 @@
+services:
+  barf_rechner:
+    build: .
+    container_name: barf_rechner
+    ports:
+      - "8501:8501"            # host_port:container_port
+    volumes:
+      - ./profile:/app/profile # persist measurement JSONs
+    restart: unless-stopped
+    labels:
+      tsdproxy.enable: "true"
+
