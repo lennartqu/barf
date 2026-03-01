@@ -8,5 +8,13 @@ services:
       - ./profile:/app/profile # persist measurement JSONs
     restart: unless-stopped
     labels:
-      tsdproxy.enable: "true"
-
+      - "tsbridge.enabled=true"
+      - "tsbridge.service.name=barf"
+      - "tsbridge.service.port=8501"
+      - "tsbridge.service.tags=tag:server"
+    networks:
+      - tailscale
+networks:
+  tailscale:
+    external: true
+    name: tailscale
